@@ -2873,8 +2873,8 @@ the 24 hours,the 24 hours,TIME,,,en,1.0
 "more than 63,000","more than 63,000",CARDINAL,,,en,1.0
 "63,000","63,000",CARDINAL,,,en,1.0
 A few years,A few years,DATE,,,en,1.0
+72,72,DATE,,,en,1.0
 the Station Fire,the Station Fire,FAC,,,en,1.0
-Eleven years later,Eleven years later,DATE,,,en,1.0
 Way Attack,Way Attack,PRODUCT,,,en,1.0
 1AP,1AP,CARDINAL,,,en,1.0
 6.1,6.1,CARDINAL,,,en,1.0
@@ -2897,7 +2897,7 @@ Heavy Stereo,Heavy Stereo,WORK_OF_ART,,,en,1.0
 +3094 chars,+3094 chars,WORK_OF_ART,,,en,1.0
 1.5 km,1.5 km,QUANTITY,,,en,1.0
 several thousand,several thousand,CARDINAL,,,en,1.0
-72,72,DATE,,,en,1.0
+Eleven years later,Eleven years later,DATE,,,en,1.0
 "November 12, 1970","November 12, 1970",DATE,,,en,1.0
 305 km/h,305 km/h,QUANTITY,,,en,1.0
 27 April 2026,27 April 2026,DATE,,,en,1.0
